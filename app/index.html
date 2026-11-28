@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Alder Household — Family Budget, November 2026</title>
+<meta name="description" content="The Alder family's November 2026 budget: income, spending, bills, goals and debts, every figure computed from one ledger.">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="topbar">
+  <h1>The Alder Household</h1>
+  <div class="month">Family budget · November 2026 · figures as of 28 November</div>
+  <div class="members">Mara &amp; Tomas Alder · June, 9 · Milo, 6</div>
+</header>
+<nav class="mainnav" aria-label="Budget sections">
+  <a href="#/overview" data-route="overview">Overview</a>
+  <a href="#/transactions" data-route="transactions">Transactions</a>
+  <a href="#/budgets" data-route="budgets">Budgets</a>
+  <a href="#/bills" data-route="bills">Bills</a>
+  <a href="#/goals" data-route="goals">Goals</a>
+  <a href="#/debts" data-route="debts">Debts</a>
+  <a href="#/reports" data-route="reports">Reports</a>
+</nav>
+<main class="wrap" id="view" aria-live="polite"></main>
+<footer class="wrap foot">
+  Every figure on this page is computed from the family's own ledger in
+  <code>data.js</code> — change a transaction and every total, chart and
+  verdict updates. Savings moves between the family's own pots are not
+  spending. No data leaves this page.
+</footer>
+<script type="module" src="app.js"></script>
+</body>
+</html>
